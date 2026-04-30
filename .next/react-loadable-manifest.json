@@ -1,0 +1,114 @@
+{
+  "app\\page.tsx -> @/components/ScrollProgress": {
+    "id": 1135,
+    "files": [
+      "static/chunks/135.a0457be22ff8c2bd.js"
+    ]
+  },
+  "app\\page.tsx -> @/components/SmoothCursor": {
+    "id": 2513,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/513.1ae13428138e0f89.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/ContactSection": {
+    "id": 6288,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/580.c94e65a354d3d79e.js",
+      "static/chunks/288.d1d083195b55f526.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/ExperienceTimeline": {
+    "id": 1692,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/580.c94e65a354d3d79e.js",
+      "static/chunks/692.7abc079e7584a313.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/Footer": {
+    "id": 5892,
+    "files": [
+      "static/chunks/892.7c8fae06572bfc96.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/HeroSection": {
+    "id": 5432,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/580.c94e65a354d3d79e.js",
+      "static/chunks/432.72b90774941d52e2.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/Navigation": {
+    "id": 7507,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/580.c94e65a354d3d79e.js",
+      "static/chunks/507.6dde64679cfaa15e.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/Projects": {
+    "id": 975,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/580.c94e65a354d3d79e.js",
+      "static/chunks/975.5d5f49b6be3c4399.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/ResumeExpertise": {
+    "id": 1177,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/580.c94e65a354d3d79e.js",
+      "static/chunks/558.e538e35008ad68fc.js"
+    ]
+  },
+  "app\\page.tsx -> @/sections/SkillsSection": {
+    "id": 2012,
+    "files": [
+      "static/chunks/c15bf2b0.52e8419f34af26ab.js",
+      "static/chunks/605.a7249f34438736f7.js",
+      "static/chunks/580.c94e65a354d3d79e.js",
+      "static/chunks/12.b068bb6ed3750f7a.js"
+    ]
+  },
+  "node_modules\\@react-three\\drei\\core\\VideoTexture.js -> hls.js": {
+    "id": null,
+    "files": []
+  },
+  "node_modules\\@react-three\\drei\\web\\FaceLandmarker.js -> @mediapipe/tasks-vision": {
+    "id": null,
+    "files": []
+  },
+  "node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 5139,
+    "files": [
+      "static/chunks/139.7a5a8e93a21948c1.js"
+    ]
+  },
+  "node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 1646,
+    "files": [
+      "static/chunks/646.f342b7cffc01feb0.js"
+    ]
+  },
+  "src\\sections\\SkillsSection.tsx -> ./SkillsGlobe": {
+    "id": 8972,
+    "files": [
+      "static/chunks/b536a0f1.171f5a420d0144e4.js",
+      "static/chunks/bd904a5c.9c0670f6b114bcd8.js",
+      "static/chunks/b79b7286.37d65316fe4a52f3.js",
+      "static/chunks/283.6da5116a41f8ec44.js"
+    ]
+  }
+}
